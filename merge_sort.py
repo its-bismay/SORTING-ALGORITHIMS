@@ -1,6 +1,6 @@
 # merge Sort
 # Time: O(n log n)
-# Space: O(1)
+# Space: O(n)
 
 A = [-5, 3, 2, 1, -3, -3, 7, 2, 2]
 
